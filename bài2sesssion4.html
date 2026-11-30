@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bài2sesssion4</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h3 id="section-report-phần-viết-chữ">1. Section <code>Report</code> (Phần viết chữ)</h3>
+<ul>
+<li>
+<p><strong>Bước 1 — Phép tính số đo:</strong></p>
+<ul>
+<li>
+<p>Vùng nội dung (4 cột):  <code>375 - 16 × 2 = 343px</code></p>
+</li>
+<li>
+<p>1 cột:  <code>(343 - 16 × 3) / 4 = 73,75px</code> (làm tròn <code>74px</code> khi kẻ lưới)</p>
+</li>
+<li>
+<p>Ô tên xe (2 cột + 1 rãnh):  <code>73,75 × 2 + 16 = 163,5px</code></p>
+</li>
+<li>
+<p>Nút Đặt xe (4 cột):  <code>343px</code></p>
+</li>
+<li>
+<p>Tổng cao 3 hàng (mỗi hàng <code>56px</code>, cách nhau <code>8px</code>):  <code>56 × 3 + 8 × 2 = 184px</code></p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Bước 3 — 4 nguyên lý phân cấp &amp; F-Pattern:</strong></p>
+<ul>
+<li>
+<p><strong>Kích thước:</strong> Tên/giá (<code>16px</code>) nổi hơn thời gian (<code>12px</code>), nút <code>Đặt xe</code> cao <code>48px</code> rõ ràng.</p>
+</li>
+<li>
+<p><strong>Độ tương phản:</strong> Chỉ nút <code>Đặt xe</code> dùng <code>#10B981</code> + chữ <code>#0F172A</code> (<code>7,04:1</code>); hàng <code>Car 4 chỗ</code> đang chọn dùng viền đậm + dấu chọn/nhãn <code>"Đã chọn"</code>, không chỉ đổi màu.</p>
+</li>
+<li>
+<p><strong>Khoảng trắng:</strong> Hàng cách nhau <code>8px</code>, khoảng cách bội số của <code>8</code>, chừa khoảng thoáng trước nút đáy.</p>
+</li>
+<li>
+<p><strong>Vị trí:</strong> Danh sách thẳng cột giá, nút <code>Đặt xe</code> cố định dưới đáy.</p>
+</li>
+<li>
+<p><strong>F-Pattern:</strong> Quét hàng đầu <span class="katex--inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.36687em; vertical-align: 0em;"></span><span class="mrel">→</span></span></span></span></span> trượt dọc mép trái 3 hàng <span class="katex--inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.36687em; vertical-align: 0em;"></span><span class="mrel">→</span></span></span></span></span> so sánh cột giá <span class="katex--inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.36687em; vertical-align: 0em;"></span><span class="mrel">→</span></span></span></span></span> dừng ở nút <code>Đặt xe</code> dưới đáy.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Bước 4 — Ghi 2 dòng “Mình đã áp dụng ở đâu”:</strong></p>
+<ul>
+<li>
+<p>Dòng 1: Áp dụng cho danh sách 3 món ăn trên màn hình chọn món của app đặt đồ ăn (không chép logo/ảnh bản quyền).</p>
+</li>
+<li>
+<p>Dòng 2: Dùng 3 hàng cao <code>56px</code>, cách nhau <code>8px</code> (tổng <code>184px</code>) trên lưới 4 cột, có 1 hàng đang chọn viền đậm + nhãn <code>"Đã chọn"</code> và nút đáy dùng 1 màu điểm nhấn (tương phản <span class="katex--inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≥</mo><mn>4</mn><mo separator="true">,</mo><mn>5</mn><mo>:</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\ge 4,5:1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.77194em; vertical-align: -0.13597em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right: 0.277778em;"></span></span><span class="base"><span class="strut" style="height: 0.83888em; vertical-align: -0.19444em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right: 0.166667em;"></span><span class="mord">5</span><span class="mspace" style="margin-right: 0.277778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right: 0.277778em;"></span></span><span class="base"><span class="strut" style="height: 0.64444em; vertical-align: 0em;"></span><span class="mord">1</span></span></span></span></span>).</p>
+</li>
+</ul>
+</li>
+</ul>
+<h3 id="section-design-phần-dựng-khung-375-x-812">2. Section <code>Design</code> (Phần dựng khung <code>375 x 812</code>)</h3>
+<p>Dựng <strong>2 khung <code>375 x 812</code></strong>, kẻ <strong>4 dải lưới dọc mờ</strong> (lề <code>16px</code>, rãnh <code>16px</code>), mọi kích thước/khoảng cách là <strong>bội số của <code>8</code></strong>, ghi số đo <code>px</code> và ghi chú tên font, cỡ chữ, độ đậm, line-height, mã màu cạnh từng khối:</p>
+<ul>
+<li>
+<p><strong>Khung 1 (Bước 2 — Chọn loại xe):</strong></p>
+<ul>
+<li>
+<p>3 hàng cao <code>56px</code>, cách nhau <code>8px</code> (tổng <code>184px</code>), 1 dòng mỗi ô, tên xe dài quá cắt <code>...</code>:</p>
+<ul>
+<li>
+<p><code>Bike</code> (<code>16px</code> SemiBold) | <code>3 phút</code> (<code>12px</code> Regular) | <code>18.000đ</code> (<code>16px</code> Bold)</p>
+</li>
+<li>
+<p><code>Car 4 chỗ</code> + dấu chọn/<code>"Đã chọn"</code> + <strong>viền đậm</strong> | <code>5 phút</code> (<code>12px</code> Regular) | <code>25.200đ</code> (<code>16px</code> Bold)</p>
+</li>
+<li>
+<p><code>Car 7 chỗ</code> (<code>16px</code> SemiBold) | <code>7 phút</code> (<code>12px</code> Regular) | <code>31.200đ</code> (<code>16px</code> Bold)</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Cột giá thẳng hàng dọc; nút <code>Đặt xe</code> ở đáy cao <code>48px</code>, rộng <code>343px</code>, nền <code>#10B981</code>, chữ <code>#0F172A</code>.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Khung 2 (Bước 4 — Danh sách trong app bạn hay dùng):</strong></p>
+<ul>
+<li>3 hàng cao <code>56px</code>, cách nhau <code>8px</code> trên lưới 4 cột, 1 hàng chọn có viền đậm + dấu chọn/nhãn <code>"Đã chọn"</code>, nút đáy dùng 1 màu điểm nhấn, không chép logo/ảnh bản quyền.</li>
+</ul>
+</li>
+</ul>
+</div>
+</body>
+
+</html>
